@@ -85,9 +85,7 @@ router.post("/login", async (req, res) => {
     const userReturn = {
       id: user.id,
       username: user.username,
-      lodgeNo: user.lodgeNo,
       role: user.role,
-      district: user.district,
     };
 
     return res.json({ message: "Login successful", user: userReturn });
